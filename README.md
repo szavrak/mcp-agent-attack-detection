@@ -68,7 +68,7 @@ python scripts/graph_ssl.py --mode content --pooled
 
 | Dataset | Source | Sessions | Tools |
 |---------|--------|----------|-------|
-| **RAS-Eval** | [GitHub](https://github.com/) (sparse-cloned automatically) | ~28k benign + 3.8k attacked | 75 |
+| **RAS-Eval** | [GitHub: lanzer-tree/RAS-Eval-v1](https://github.com/lanzer-tree/RAS-Eval-v1), commit `977c528` (sparse-cloned automatically) | ~28k benign + 3.8k attacked | 75 |
 | **ATBench** | [HuggingFace: AI45Research/ATBench](https://huggingface.co/datasets/AI45Research/ATBench) | ~1k (503 safe / 497 unsafe) | 2,084 |
 
 ### Automatic download
@@ -97,7 +97,7 @@ data/raw/
 
 If the script fails, you can download manually:
 
-1. **RAS-Eval**: Clone the [RAS-Eval repo](https://github.com/) and copy the `data/logs/` and `data/attacked/` folders into `data/raw/ras_eval/`.
+1. **RAS-Eval**: Clone the [RAS-Eval-v1 repo](https://github.com/lanzer-tree/RAS-Eval-v1), check out commit `977c528536776312caf294a64b4c9b76a7b248c8`, and copy the `data/logs/` and `data/attacked/` folders into `data/raw/ras_eval/`. The original RAS-Eval repository was renamed to RAS-Eval-v1 by its authors in November 2026; `lanzer-tree/RAS-Eval` now holds a different benchmark and does not reproduce these results.
 2. **ATBench**: Download `test.json` from [HuggingFace](https://huggingface.co/datasets/AI45Research/ATBench) and save it as `data/raw/atbench/atbench.json`.
 
 > **Note**: ATBench requires `huggingface_hub` (`pip install huggingface_hub`). RAS-Eval uses a git sparse checkout (no extra dependencies).
